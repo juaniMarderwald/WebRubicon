@@ -1,0 +1,9 @@
+<svg width="900" height="675" viewBox="0 0 900 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="675" fill="#F7F3EB"/>
+  <rect x="110" y="210" width="680" height="310" rx="28" fill="#FFFFFF" stroke="#245F73" stroke-opacity=".18" stroke-width="8"/>
+  <rect x="168" y="276" width="170" height="244" fill="#245F73" fill-opacity=".82"/>
+  <rect x="386" y="276" width="120" height="112" rx="14" fill="#D99058" fill-opacity=".6"/>
+  <rect x="556" y="276" width="120" height="112" rx="14" fill="#D99058" fill-opacity=".6"/>
+  <path d="M100 235 450 92l350 143" stroke="#163D4D" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="450" y="610" text-anchor="middle" fill="#163D4D" font-family="Arial, sans-serif" font-size="30" font-weight="700">Foto 1: fachada o edificio</text>
+</svg>

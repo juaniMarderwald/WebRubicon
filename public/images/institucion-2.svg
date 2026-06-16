@@ -1,0 +1,10 @@
+<svg width="900" height="675" viewBox="0 0 900 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="675" fill="#FFF8ED"/>
+  <circle cx="238" cy="260" r="58" fill="#245F73"/>
+  <circle cx="450" cy="238" r="70" fill="#D99058"/>
+  <circle cx="662" cy="260" r="58" fill="#245F73"/>
+  <path d="M142 518c28-112 92-168 190-168s162 56 190 168" fill="#245F73" fill-opacity=".18"/>
+  <path d="M304 530c30-130 90-195 146-195s116 65 146 195" fill="#D99058" fill-opacity=".34"/>
+  <path d="M378 518c28-112 92-168 190-168s162 56 190 168" fill="#245F73" fill-opacity=".18"/>
+  <text x="450" y="610" text-anchor="middle" fill="#163D4D" font-family="Arial, sans-serif" font-size="30" font-weight="700">Foto 2: actividades comunitarias</text>
+</svg>

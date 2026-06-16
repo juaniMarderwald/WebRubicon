@@ -1,0 +1,11 @@
+<svg width="900" height="675" viewBox="0 0 900 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="675" fill="#F7F3EB"/>
+  <rect x="130" y="120" width="640" height="390" rx="32" fill="#FFFFFF" stroke="#245F73" stroke-opacity=".18" stroke-width="8"/>
+  <rect x="190" y="178" width="520" height="92" rx="18" fill="#245F73" fill-opacity=".2"/>
+  <rect x="190" y="310" width="220" height="150" rx="24" fill="#D99058" fill-opacity=".52"/>
+  <rect x="490" y="310" width="220" height="150" rx="24" fill="#245F73" fill-opacity=".7"/>
+  <circle cx="255" cy="535" r="34" fill="#245F73"/>
+  <circle cx="450" cy="535" r="34" fill="#D99058"/>
+  <circle cx="645" cy="535" r="34" fill="#245F73"/>
+  <text x="450" y="620" text-anchor="middle" fill="#163D4D" font-family="Arial, sans-serif" font-size="30" font-weight="700">Foto 3: aula, taller o sala</text>
+</svg>
